@@ -1,5 +1,11 @@
-# PlatformIO
-.pio
+# ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+
+# PlatformIO leftover
+.pio/
 
 # IDE
 .vscode/
